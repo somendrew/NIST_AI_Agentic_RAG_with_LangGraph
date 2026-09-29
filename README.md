@@ -4,24 +4,7 @@ An agentic, multi-turn Retrieval-Augmented Generation (RAG) system built with **
 
 ---
 
-## Table of Contents
-- [Overview](#overview)
-- [Knowledge Base](#knowledge-base)
-- [Architecture & Graph Design](#architecture--graph-design)
-- [Tech Stack & Design Decisions](#tech-stack--design-decisions)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-  - [Environment Configuration](#environment-configuration)
-  - [Document Ingestion](#document-ingestion)
-  - [Running the Application](#running-the-application)
-- [Conversational Example](#conversational-example)
-- [Failure Handling & Guardrails](#failure-handling--guardrails)
-- [Known Limitations](#known-limitations)
-- [License](#license)
 
----
 
 ## Overview
 
