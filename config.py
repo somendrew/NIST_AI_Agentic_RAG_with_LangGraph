@@ -41,7 +41,7 @@ TEXT_CHUNK_OVERLAP = 100 #10-15% overlap,
 
 
 #text chunking (doc2: Mostly tables)
-TABLE_TEXT_CHUNK_SIZE = 1500
+TABLE_CHUNK_MAX_CHARS = 1500
 
 #retriever settings
 RETRIEVER_K = 6
